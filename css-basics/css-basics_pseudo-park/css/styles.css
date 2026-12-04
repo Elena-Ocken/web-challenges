@@ -20,8 +20,11 @@
   background-color: lightgoldenrodyellow;
 }
 
-.animal {
-  padding: 16px;
+.animal crocodile,
+.animal giraffe,
+.animal dino {
+  padding: 32px;
+  font-size: 32px;
 
   /*
     The animals are very small.
